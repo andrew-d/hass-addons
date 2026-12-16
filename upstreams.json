@@ -3,7 +3,7 @@
         "repository": "https://github.com/tsujamin/hass-addons",
         "prefix": "tailscale",
         "branch": "main",
-        "ref": "b8264d8a08340fe5d156842d51279f904c79b152",
+        "ref": "b3f306b05374cf6d614b61363b1d42208bf4034e",
         "patches": [
             "patches/tailscale.patch"
         ]
